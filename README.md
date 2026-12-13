@@ -99,7 +99,7 @@ Cette transformation a permis de passer de 7 542 lignes sources à une table ana
 - Comparaison des évolutions annuelles, trimestrielles et mensuelles.
 - Segmentation des données par catégorie, origine géographique, niveau de gravité et type de risque.
 - Analyse du parcours de traitement des signalements : transmission, lecture, réponse et promesse d'action.
-- Conception de visualisations et restitution des résultats sous forme de dashboard.
+- Conception de visualisations et restitution des résultats sous forme de dashboard Looker Studio
 
 ## Principaux résultats
 
