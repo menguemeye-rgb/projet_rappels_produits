@@ -137,7 +137,7 @@ Ces résultats mettent en évidence l'importance de la vigilance des consommateu
 - **SQL** : interrogation et extraction des données.
 - **Google BigQuery** : stockage et centralisation des données.
 - **Jupyter Notebook** : développement et documentation des traitements.
-- **Dashboard BI** : visualisation et restitution des résultats.
+- **Looker Studio** : visualisation et restitution des résultats.
 
 ## Livrables
 
