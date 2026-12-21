@@ -38,7 +38,7 @@ La période principale d'analyse descriptive couvre les années 2021 à 2025.
 
 ## Ma contribution au projet
 
-Dans le cadre de ce projet collectif, j'ai pris en charge deux volets d'analyse : l'analyse descriptive des alertes produits au sein de l'Union européenne et l'analyse du marché français, avec un focus sur les signalements consommateurs et la réactivité des professionnels.
+Dans le cadre de ce projet collectif, j'ai pris en charge deux volets d'analyse : l'analyse descriptive des mesures correctives émises au sein de l'Union européenne, ainsi l'étude des signalements consommateurs et la réactivité des professionnels sur le marché Français.
 
 ### 1. Analyse descriptive des alertes produits au sein de l'Union européenne
 
