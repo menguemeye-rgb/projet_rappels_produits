@@ -112,22 +112,6 @@ Cette transformation a permis de passer de 7 542 lignes sources à une table ana
 
 Ces résultats mettent en évidence l'importance de la vigilance des consommateurs, de la traçabilité des produits et de la transformation des signalements en actions correctives concrètes.
 
-## Compétences mobilisées
-
-- Data Cleaning & Data Wrangling
-- Analyse exploratoire des données (EDA)
-- Manipulation de données volumineuses
-- Extraction et structuration de données textuelles
-- Feature Engineering
-- Contrôle de la qualité des données
-- Processus ETL
-- Analyse descriptive et comparative
-- Analyse de séries temporelles
-- Construction et suivi de KPI
-- Data Visualization & Business Intelligence
-- Data Storytelling
-- Analyse métier et aide à la décision
-- Travail collaboratif
 
 ## Technologies utilisées
 
